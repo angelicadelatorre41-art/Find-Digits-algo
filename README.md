@@ -1,1 +1,1 @@
-# Find-Digits-algo
+# Find-Digits-algo The program counts how many digits in a number evenly divide the number itself. It loops through each digit, skips zeros, and increases the count if the digit divides the original number without a remainder. Finally, it prints the count for each test case.
